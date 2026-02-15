@@ -6,6 +6,8 @@ Herramienta **enterprise** para eliminar carpetas de forma **segura, auditable y
 
 ---
 
+![Descripcion de la imagen](https://github.com/Azzlaer/TerminateZ/blob/main/imagen01.png?raw=true)
+
 ## ✨ Características principales
 
 - 🛡️ **Protección de carpetas críticas del sistema**
